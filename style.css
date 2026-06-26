@@ -1,0 +1,291 @@
+:root {
+    --gold: #d4af37;
+    --cake-pink: #ff8fa3;
+    --cake-dark: #ff4d6d;
+    --bg-dark: #0f0c29;
+}
+*{
+    box-sizing: border-box;
+    user-select: none;
+}
+
+img{
+    max-width:100%;
+    height:auto;
+}
+
+html{
+    font-size:16px;
+}
+
+@media (max-width:480px){
+    html{
+        font-size:15px;
+    }
+}
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, #0f0c29, #302b63, #24243e);
+    color: white;
+    font-family: 'Cairo', sans-serif;
+    overflow-x: hidden;
+    
+}
+
+/* شاشة الدخول */
+#welcome-screen {
+    position: fixed;
+    inset: 0;
+    background: var(--bg-dark);
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#entry-btn {
+    background: var(--gold);
+    border: none;
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.5);
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.moon-message {
+    font-family: 'Amiri', serif;
+    font-size: 2.2rem;
+    color: var(--gold);
+    margin-bottom: 10px;
+    animation: fadeInUp 1s ease;
+}
+
+.main-title {
+    font-size: 2.5rem;
+    font-weight: 900;
+    text-shadow: 0 0 15px rgba(255,255,255,0.3);
+}
+
+/* التورتة الاحترافية بالـ CSS */
+.cake-box { margin: 50px 0; }
+
+.cake-wrapper {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    margin: 0 auto;
+    cursor: pointer;
+}
+
+.cake-layer {
+    position: absolute;
+    width: 200px;
+    border-radius: 10px;
+}
+
+.layer-bottom { height: 60px; background: #6d4c41; bottom: 0; width: 220px; left: -10px; }
+.layer-middle { height: 50px; background: #8d6e63; bottom: 50px; width: 190px; left: 5px; }
+.layer-top { height: 40px; background: var(--cake-pink); bottom: 90px; width: 160px; left: 20px; }
+
+.icing {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 15px;
+    background: white; border-radius: 10px 10px 0 0;
+}
+
+.plate {
+    position: absolute;
+    bottom: -10px; left: -30px;
+    width: 260px; height: 15px;
+    background: #ccc; border-radius: 50%;
+}
+
+.candle {
+    position: absolute;
+    width: 10px; height: 40px;
+    background: linear-gradient(to right, #e91e63, #f06292);
+    bottom: 130px; left: 50%; transform: translateX(-50%);
+}
+
+.flame {
+    position: absolute;
+    top: -15px; left: 50%; transform: translateX(-50%);
+    width: 15px; height: 25px;
+    background: orange; border-radius: 50% 50% 20% 20%;
+    box-shadow: 0 0 20px orange;
+    animation: flicker 0.1s infinite alternate;
+}
+
+@keyframes flicker {
+    from { opacity: 0.9; transform: translateX(-50%) scale(1); }
+    to { opacity: 1; transform: translateX(-50%) scale(1.1); }
+}
+
+/* العداد */
+.countdown-grid {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.time-unit {
+    background: rgba(255,255,255,0.05);
+    padding: 15px;
+    border-radius: 15px;
+    min-width: 80px;
+    border-bottom: 3px solid var(--gold);
+}
+
+.time-unit span { font-size: 2rem; display: block; color: var(--gold); font-weight: bold; }
+
+/* الرسالة */
+.letter-card {
+    background: rgba(255,255,255,0.03);
+    padding: 40px;
+    border-radius: 30px;
+    margin-top: 50px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+    line-height: 2;
+}
+
+.footer-dedication {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.yousef { color: var(--gold); font-weight: bold; font-size: 1.2rem; }
+
+/* ===========================
+Responsive Design
+=========================== */
+
+/* تابلت */
+@media (max-width: 768px) {
+
+    .container {
+        padding: 30px 15px;
+    }
+
+    .moon-message {
+        font-size: 1.7rem;
+    }
+
+    .main-title {
+        font-size: 2rem;
+    }
+
+    .cake-wrapper {
+        width: 170px;
+        height: 170px;
+        transform: scale(.85);
+    }
+
+    .letter-card {
+        padding: 25px;
+        border-radius: 20px;
+        font-size: .95rem;
+    }
+
+    .countdown-grid {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .time-unit {
+        min-width: 70px;
+        padding: 12px;
+    }
+
+    .time-unit span {
+        font-size: 1.6rem;
+    }
+
+    #entry-btn {
+        padding: 14px 32px;
+        font-size: 1rem;
+    }
+
+}
+
+/* موبايل */
+@media (max-width: 480px) {
+
+    .container {
+        padding: 20px 12px;
+    }
+
+    .moon-message {
+        font-size: 1.3rem;
+        line-height: 1.6;
+    }
+
+    .main-title {
+        font-size: 1.6rem;
+        line-height: 1.4;
+    }
+
+    .cake-box {
+        margin: 35px 0;
+    }
+
+    .cake-wrapper {
+        transform: scale(.7);
+        transform-origin: center;
+    }
+
+    .countdown-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        max-width: 240px;
+        margin: 20px auto 0;
+    }
+
+    .time-unit {
+        min-width: auto;
+        width: 100%;
+        padding: 10px;
+    }
+
+    .time-unit span {
+        font-size: 1.4rem;
+    }
+
+    .letter-card {
+        padding: 18px;
+        border-radius: 18px;
+        font-size: .9rem;
+        line-height: 1.9;
+    }
+
+    .footer-dedication {
+        margin-top: 20px;
+        padding-top: 15px;
+    }
+
+    .yousef {
+        font-size: 1rem;
+    }
+
+    #entry-btn {
+        width: 90%;
+        max-width: 280px;
+        padding: 14px;
+        font-size: 1rem;
+    }
+
+}

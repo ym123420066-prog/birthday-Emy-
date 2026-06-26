@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ميلاد إيمان الـ 20 | احتفال خاص</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Amiri:ital,wght@1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ستار البداية لضمان عمل الأغنية -->
+    <div id="welcome-screen">
+        <div class="welcome-content">
+            <h2>مرحباً بكِ في يومكِ المميّز</h2>
+            <p>اضغطي لفتح المفاجأة</p>
+            <button id="entry-btn">دخول الاحتفال ✨</button>
+        </div>
+    </div>
+
+    <div class="stars-bg"></div>
+
+    <main class="container">
+        <!-- رسالة القمر -->
+        <div class="moon-message">
+            <span class="highlight">اليوم أتمَّ القمر عيده الـ 20</span>
+        </div>
+
+        <h1 class="main-title">إيمان عبد الخالق السيد</h1>
+
+        <!-- التورتة الاحترافية المحدثة -->
+        <div class="cake-box">
+            <div class="cake-wrapper" id="cake-click">
+                <div class="candle">
+                    <div class="flame" id="main-flame"></div>
+                </div>
+                <div class="cake-layer layer-top">
+                    <div class="icing"></div>
+                    <div class="drip"></div>
+                </div>
+                <div class="cake-layer layer-middle"></div>
+                <div class="cake-layer layer-bottom"></div>
+                <div class="plate"></div>
+            </div>
+            <p class="cake-hint">اضغطي على الشمعة لتتمني أمنية..</p>
+        </div>
+
+        <!-- العداد التنازلي -->
+        <section class="timer-section">
+            <h3 id="year-label">العد التنازلي لعيد ميلادك القادم</h3>
+            <div class="countdown-grid">
+                <div class="time-unit"><span id="days">00</span><label>يوم</label></div>
+                <div class="time-unit"><span id="hours">00</span><label>ساعة</label></div>
+                <div class="time-unit"><span id="minutes">00</span><label>دقيقة</label></div>
+                <div class="time-unit"><span id="seconds">00</span><label>ثانية</label></div>
+            </div>
+        </section>
+
+        <!-- الرسالة الشخصية -->
+        <article class="letter-card">
+            <p id="message-text"></p>
+            <div class="footer-dedication">
+                بكامل البرود المعتاد،<br>
+                <span class="yousef">من صديقك البارد: يوسف محمود</span>
+            </div>
+        </article>
+    </main>
+
+    <!-- الأغنية (Happy Birthday) -->
+    <audio id="hbd-audio" loop>
+        <source src="./WhatsApp Audio 2026-06-26 at 11.01.21 PM.mpeg" type="audio/mpeg">
+    </audio>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
